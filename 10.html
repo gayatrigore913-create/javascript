@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rock Paper Scissors</title>
+<link rel="stylesheet" href="10.css">
+</head>
+<body>
+<h2>Rock Paper Scissors Game</h2>
+<button onclick="playGame()">Play Game</button>
+<button onclick="resetScore()">Reset Score</button>
+<script>
+let score = Number(localStorage.getItem("score")) || 0;
+let highScore = Number(localStorage.getItem("highScore")) || 0;
+function playGame()
+{
+    let choice = ["Rock","Paper","Scissors"];
+    let player = prompt("Enter Rock, Paper or Scissors");
+    let computer = choice[Math.floor(Math.random()*3)];
+    if(player == computer)
+    {
+        alert("Draw");
+    }
+    else if(
+        (player=="Rock" && computer=="Scissors") ||
+        (player=="Paper" && computer=="Rock") ||
+        (player=="Scissors" && computer=="Paper")
+    )
+    {
+        alert("You Win");
+        score++;
+    }
+    else
+    {
+        alert("You Lose");
+    }
+    if(score > highScore)
+    {
+        highScore = score;
+    }
+    localStorage.setItem("score",score);
+    localStorage.setItem("highScore",highScore);
+    console.log("Player :",player);
+    console.log("Computer :",computer);
+    console.log("Current Score :",score);
+    console.log("High Score :",highScore);
+}
+function resetScore()
+{
+    score = 0;
+    highScore = 0;
+    alert("Score Reset Successfully");
+    console.log("Current Score :",score);
+    console.log("High Score :",highScore);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Show Result</title>
+     <link rel="stylesheet" href="08.css">
+</head>
+<body>
+    <h1>------Student Result Calculator------</h1> 
+    <div class="box">
+         <label for="text">Mother's Name</label>
+            <input type="name" id="text" placeholder="Enter your Mother's Name">
+            <label for="Seat">Seat Number</label>
+            <input type="number" id="seat" placeholder="Enter your Seat Number">
+    <button onclick="result()">Show Result</button>
+    </div>
+    <script>
+        let result = () =>
+    {
+        let sub1 = Number(prompt("Enter the Marks of Subject 1"));
+        let sub2 = Number(prompt("Enter the Marks of Subject 2"));
+        let sub3 = Number(prompt("Enter the Marks of Subject 3"));
+        let Total = sub1 + sub2 + sub3;
+        let Percentage = (Total/3)*100 to Fixed(2);
+        console.log("Subject 1 Mark:" +sub1);
+        console.log("Subject 2 Mark:" +sub2);
+        console.log("Subject 3 Mark:" +sub3);
+         console.log("Total Mark:" +Total);
+          console.log("Total Percentage:" +Percentage+"%");
+        if(Percentage>=90){
+            console.log("Grade A")
+        }
+        else if(Percentage>=70){
+            console.log("Grade B")
+        }
+        else if(Percentage>=50){
+            console.log("Grade C")
+        }
+        else {
+            console.log("Fail")
+        }
+    }
+    </script>
+    
+</body>
+</html>

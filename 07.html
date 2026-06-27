@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator Program</title>
+     <link rel="stylesheet" href="06.css">
+</head>
+<body>
+    <h1>--------Simple Calculator Program--------</h1>
+    <script>
+        let num1=Number(prompt("Enter First Number"));
+        let num2=Number(prompt("Enter Second Number"));
+        const add = (num1,num2) =>alert("Addition is =" +(num1+num2));
+        const sub = (num1,num2) =>alert("Subtraction is="+(num1-num2));
+        const mul = (num1,num2) =>alert("Multiplication is="+(num1*num2));
+        const div = (num1,num2) =>alert("Division is ="+(num1/num2));
+        const mod = (num1,num2) =>alert("Module is ="+(num1%num2));
+        const exp = (num1,num2) =>alert("Exponential is="+(num1**num2));  
+    </script>
+    <div class="btn">
+    <button class="add"
+     onclick="add(num1,num2)">Add</button>
+    <button class="sub"
+    onclick="sub(num1,num2)">Sub</button>
+    <button class="mul"
+    onclick="mul(num1,num2)">Mul</button>
+    <button class="div"
+    onclick="div(num1,num2)">Div</button>
+    <button class="mod"
+    onclick="mod(num1,num2)">Mod</button>
+    <button class="exp"
+    onclick="exp(num1,num2)">Exp</button>
+    </div>
+</body>
+</html>

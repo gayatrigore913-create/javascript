@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Counter</title>
+    <link rel="stylesheet" href="06.css">
+</head>
+
+<body>
+    <h2 id="score">---------Cricket Score Counter---------</h2>
+    <button onclick="
+        Run = 0;
+        Wicket = 0;
+        boll = 40;
+        console.log(' Total Run=', Run);
+        console.log('Total Wicket=', Wicket);
+        console.log('Total Bolls=', boll);
+    ">
+        Total Run
+    </button>
+     <button onclick="
+        Run++;
+        Wicket++;
+        boll--;
+        console.log('Added Run=', Run);
+        console.log('Wicket=', Wicket);
+        console.log('Bolls=', boll);
+    ">
+        Add Run
+    </button>
+     <button onclick="
+        Run+=4;
+        Wicket++;
+        boll--;
+        console.log('4 Run is Added=', Run);
+        console.log('Wicket=', Wicket);
+        console.log('Bolls=', boll);
+    ">
+        Add 4 Run
+    </button>
+    <button onclick="
+        Run+=6;
+        Wicket++;
+        boll--;
+        console.log('6 Run is Added=', Run);
+        console.log('Wicket=', Wicket);
+        console.log('Bolls=', boll);
+    ">
+        Add 6 Run
+    </button>
+    <button onclick="
+        Run++;
+        Wicket++;
+        boll--;
+        console.log('Total Run =', Run);
+        console.log('Wicket is Added=', Wicket);
+        console.log('Bolls=', boll);
+    ">
+        Add Wicket
+    </button>
+    <button onclick="
+        Run = 0;
+        Wicket = 0;
+        boll = 40;
+        console.log(' Total Run=', Run);
+        console.log('Total Wicket=', Wicket);
+        console.log('Total Bolls=', boll);
+    ">
+        Show Reset
+    </button>
+
+    <script>
+        let Run = 0;
+        let Wicket = 0;
+        let boll = 40;
+ console.log("Run =", Run);
+ console.log("Wicket =", Wicket);
+ console.log("Bolls =", boll);
+    </script>
+
+</body>
+
+</html>
